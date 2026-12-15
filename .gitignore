@@ -1,0 +1,12 @@
+# Model weights (exceed GitHub 100MB limit)
+*.safetensors
+*.bin
+*.gguf
+*.pt
+*.pth
+abliterated/
+
+# Secrets & environment
+.env
+*.key
+__pycache__/
